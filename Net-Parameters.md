@@ -188,3 +188,9 @@ DESCRIPTOR.message_types_by_name['V1LayerParameter'] = _V1LAYERPARAMETER
 DESCRIPTOR.message_types_by_name['V0LayerParameter'] = _V0LAYERPARAMETER
 DESCRIPTOR.enum_types_by_name['Phase'] = _PHASE
 ```
+
+## On parsing weights
+
+Suppose you have extracted `layers`, and then for each `layer`, there is an attribute `blobs`,
+if the length of the list is not 0, then the first element is weight matrix, and the second element is the bias.
+they can be accessed by `blobs[0].data` and `blobs[1].data`.
